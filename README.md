@@ -38,4 +38,3 @@ I am a Computer Science student with 3 years of experience in coding. I focus on
 
 ### 📫 How to reach me:
 - **Location:** Bangkok, Thailand 📍
-- **LinkedIn:** [Your Profile Link]
